@@ -221,7 +221,7 @@ elim H1; reflexivity.
 apply freshname_is.
 assumption.
 intro.
-apply hyprec with (p0 := q) (t := t).
+apply hyprec with (p := q) (t := t).
 assumption.
 apply fresh_after_subs.
 assumption.
@@ -304,7 +304,7 @@ intro; reflexivity.
 intro; reflexivity.
 apply tail_typed.
 assumption.
-intro not_same; apply hyprec with (p := p) (t0 := t').
+intro not_same; apply hyprec with (p := p) (t := t').
 assumption.
 apply fresh_after_subs.
 assumption.
